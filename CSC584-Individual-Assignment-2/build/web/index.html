@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Personal Profile Form</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Personal Profile Form</h2>
+
+        <form action="ProfileServlet" method="post">
+            
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Abbas Bin Ghaffar" required>
+            </div>
+            
+            <div>
+                <label for="studentId">Student ID:</label>
+                <input type="text" id="studentId" name="studentId" required pattern="[0-9]+" title="Please enter numbers only" placeholder="e.g. 2025123456">
+            </div>
+
+            <div>
+                <label for="programme">Programme:</label>
+                <input type="text" id="programme" name="programme" placeholder="e.g. CDCS240" required>
+            </div>
+
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="e.g. 2025123450@student.uitm.edu.my" required>
+            </div>
+
+            <div>
+                <label for="hobbies">Hobbies:</label>
+                <input type="text" id="hobbies" name="hobbies" placeholder="e.g. Travelling, Reading" required>
+            </div>
+
+            <div>
+                <label for="bio">Short Self-Introduction:</label>
+                <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Write an introduction about yourself" required></textarea>
+            </div>
+
+            <div class="button-group">
+                <input type="submit" value="Submit" class="btn-half">
+                <a href="ProfileServlet" class="btn btn-half btn-view-all">View All Profiles</a>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>

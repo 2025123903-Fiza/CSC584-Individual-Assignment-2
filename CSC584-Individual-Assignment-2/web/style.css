@@ -1,0 +1,232 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Author     : User
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 30px;
+}
+
+.container, .profile-card {
+    background: #FFD1DC;
+    padding: 25px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.container-wide {
+    background: #FFD1DC;
+    padding: 25px;
+    border-radius: 8px;
+    width: 95%;
+    max-width: 1100px;
+    margin: 20px auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 0;
+}
+
+div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #34495e;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #95a5a6; 
+    font-style: italic; 
+    opacity: 1; 
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"], button, a.btn {
+    background-color: #FB607F;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+input[type="submit"]:hover, button:hover, a.btn:hover {
+    background-color: #e04b6a;
+}
+
+p {
+    color: #34495e;
+    line-height: 1.6;
+    border-bottom: 1px solid #ecf0f1;
+    padding-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    color: #34495e;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+.search-form {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.search-form div {
+    margin-bottom: 0;
+}
+
+.search-form input[type="text"] {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.search-btn {
+    width: auto;
+    padding: 8px 20px;
+    margin-bottom: 0;
+}
+
+.btn-reset {
+    background-color: #7f8c8d;
+    width: auto;
+    padding: 8px 20px;
+    margin-bottom: 0;
+    display: inline-block;
+}
+
+.btn-reset:hover {
+    background-color: #6c7a89;
+}
+
+.btn-view-all {
+    background-color: #2c3e50;
+    width: auto;
+    padding: 8px 20px;
+    margin-bottom: 0;
+    display: inline-block;
+}
+
+.btn-view-all:hover {
+    background-color: #34495e;
+}
+
+.btn-edit, .btn-delete {
+    padding: 5px 8px;
+    font-size: 12px;
+    display: inline-block;
+    margin-right: 4px;
+    margin-bottom: 0;
+    width: auto !important;
+}
+
+.btn-edit {
+    background-color: #f39c12;
+}
+
+.btn-edit:hover {
+    background-color: #d35400;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}
+
+td:last-child {
+    white-space: nowrap;
+    width: 1%;
+}
+
+.btn-register {
+    width: auto;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+.btn-half {
+    flex: 1;
+    width: auto !important;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.text-center {
+    text-align: center;
+}

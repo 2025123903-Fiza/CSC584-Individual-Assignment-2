@@ -21,9 +21,28 @@ The Student Profile Management System is a web application designed to store and
 ## Screenshots of the System
 
 ### 1. Registration Form (`index.html`)
+![Registration Form](1.jpeg)
 
+### 2. Submitted Profile Page (`profile.jsp`)
+![Submitted Profile](2.jpeg)
 
-### 2. View & Search Profiles (`viewProfiles.jsp`)
+### 3. View All Profiles (`viewProfiles.jsp`)
+![View Profiles](3.jpeg)
 
+### 4. Edit Student Profile (`editProfile.jsp`)
+![Edit Profile](4.jpeg)
 
-### 3. Edit Profile Form (`editProfile.jsp`)
+### 5. Search Functionality Results
+![Search Results](5.jpeg)
+
+### 6 & 7. Additional Record Creation & Table View
+![Additional Record](6.jpeg)
+![Table View](7.jpeg)
+
+### 8, 9 & 10. Profile Management & Deletion Prompt
+![Management 1](8.jpeg)
+![Management 2](9.jpeg)
+![Delete Confirmation Prompt](10.jpeg)
+
+### 11. Final Updated Profile List
+![Final List](11.jpeg)

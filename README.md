@@ -21,7 +21,7 @@ The Student Profile Management System is a web application designed to store and
 ## Screenshots of the System
 
 ### 1. Registration Form (`index.html`)
-![Registration Form](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1.jpeg)
+![Registration Form](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1.JPEG)
 
 ### 2. Submitted Profile Page (`profile.jsp`)
 ![Submitted Profile](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/2.jpeg)

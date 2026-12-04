@@ -46,3 +46,4 @@ The Student Profile Management System is a web application designed to store and
 
 ### 11. Final Updated Profile List
 ![Final List](<OUTPUT_INDIVIDUAL ASSIGNMENT 2- CSC584/11.jpeg>)
+

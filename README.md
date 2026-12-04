@@ -21,28 +21,28 @@ The Student Profile Management System is a web application designed to store and
 ## Screenshots of the System
 
 ### 1. Registration Form (`index.html`)
-![Registration Form](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1.JPEG)
+![Registration Form](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1)
 
 ### 2. Submitted Profile Page (`profile.jsp`)
-![Submitted Profile](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/2.jpeg)
+![Submitted Profile](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/2)
 
 ### 3. View All Profiles (`viewProfiles.jsp`)
-![View Profiles](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/3.jpeg)
+![View Profiles](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/3)
 
 ### 4. Edit Student Profile (`editProfile.jsp`)
-![Edit Profile](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/4.jpeg)
+![Edit Profile](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/4)
 
 ### 5. Search Functionality Results
-![Search Results](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/5.jpeg)
+![Search Results](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/5)
 
 ### 6 & 7. Additional Record Creation & Table View
-![Additional Record](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/6.jpeg)
-![Table View](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/7.jpeg)
+![Additional Record](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/6)
+![Table View](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/7)
 
 ### 8, 9 & 10. Profile Management & Deletion Prompt
-![Management 1](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/8.jpeg)
-![Management 2](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/9.jpeg)
-![Delete Confirmation Prompt](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/10.jpeg)
+![Management 1](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/8)
+![Management 2](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/9)
+![Delete Confirmation Prompt](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/10)
 
 ### 11. Final Updated Profile List
-![Final List](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/11.jpeg)
+![Final List](OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/11)

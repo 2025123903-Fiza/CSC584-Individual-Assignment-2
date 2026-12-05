@@ -24,24 +24,25 @@ The Student Profile Management System is a web application designed to store and
 ![1](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/1.jpeg?raw=true)
 
 ### 2. Submitted Profile Page (`profile.jsp`)
-![2](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/2.jpeg)
+![2](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/2.jpeg?raw=true)
 
 ### 3. View All Profiles (`viewProfiles.jsp`)
-![3](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/3.jpeg)
+![3](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/3.jpeg?raw=true)
 
 ### 4. Edit Student Profile (`editProfile.jsp`)
-![4](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/4.jpeg)
+![4](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/4.jpeg?raw=true)
 
 ### 5. Search Functionality Results
-![5](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/5.jpeg)
+![5](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/5.jpeg?raw=true)
+
 ### 6 & 7. Additional Record Creation & Table View
-![6](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/6.jpeg)
-![7](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/7.jpeg)
+![6](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/6.jpeg?raw=true)
+![7](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/7.jpeg?raw=true)
 
 ### 8, 9 & 10. Profile Management & Deletion Prompt
-![8](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/8.jpeg)
-![9](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/9.jpeg)
-![10](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/10.jpeg)
+![8](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/8.jpeg?raw=true)
+![9](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/9.jpeg?raw=true)
+![10](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/10.jpeg?raw=true)
 
 ### 11. Final Updated Profile List
-![11](CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/11.jpeg)
+![11](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/11.jpeg?raw=true)

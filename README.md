@@ -42,6 +42,8 @@ The Student Profile Management System is a web application designed to store and
 ### 8, 9 Student Search Functionality
 ![8](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/8.jpeg?raw=true)
 ![9](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/9.jpeg?raw=true)
+
+### 10. Delete Confirmation Prompt
 ![10](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/10.jpeg?raw=true)
 
 ### 11. Final Updated Profile List

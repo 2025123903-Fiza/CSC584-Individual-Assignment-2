@@ -32,7 +32,7 @@ The Student Profile Management System is a web application designed to store and
 ### 4. Edit Student Profile (`editProfile.jsp`)
 ![4](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/4.jpeg?raw=true)
 
-### 5. Search Functionality Results
+### 5. Update & Return View (`viewProfiles.jsp`)
 ![5](https://github.com/2025123903-Fiza/CSC584-Individual-Assignment-2/blob/main/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGMENT_2_CSC584/5.jpeg?raw=true)
 
 ### 6 & 7. Additional Record Creation & Table View

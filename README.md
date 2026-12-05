@@ -21,7 +21,7 @@ The Student Profile Management System is a web application designed to store and
 ## Screenshots of the System
 
 ### 1. Registration Form (`index.html`)
-![1](https://raw.githubusercontent.com/2025123903-Fiza/CSC584-Individual-Assignment-2/master/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1.jpeg)
+![1](CSC584-Individual-Assignment-2/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/1.jpeg)
 
 ### 2. Submitted Profile Page (`profile.jsp`)
 ![2](https://raw.githubusercontent.com/2025123903-Fiza/CSC584-Individual-Assignment-2/master/CSC584-Individual-Assignment-2/OUTPUT_INDIVIDUAL_ASSIGNMENT_2_CSC584/2.jpeg)
